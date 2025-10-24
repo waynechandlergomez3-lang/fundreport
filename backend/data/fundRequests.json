@@ -1,0 +1,45 @@
+[
+  {
+    "id": "3554d9a7-4d99-4c4b-86f0-8bb669ddcfec",
+    "department": "Branch-1",
+    "amount": 5000,
+    "purpose": "Office Equipment",
+    "status": "Approved",
+    "currentApprover": "GM",
+    "submittedBy": "Branch-1 Manager",
+    "submittedAt": "2025-08-30T08:42:54.249Z",
+    "history": [
+      {
+        "step": "Submitted",
+        "by": "Branch-1 Manager",
+        "at": "2025-08-30T08:42:54.249Z",
+        "note": "Initial submission"
+      },
+      {
+        "step": "HR Approved",
+        "by": "HR",
+        "note": "Equipment request is justified",
+        "at": "2025-08-30T08:42:54.268Z"
+      },
+      {
+        "step": "Accounting Approved",
+        "by": "Accounting",
+        "note": "Within budget allocation",
+        "at": "2025-08-30T08:42:54.276Z"
+      },
+      {
+        "step": "Finance Approved",
+        "by": "Finance",
+        "note": "Funds available",
+        "at": "2025-08-30T08:42:54.284Z"
+      },
+      {
+        "step": "GM Approved",
+        "by": "GM",
+        "note": "Final approval granted",
+        "at": "2025-08-30T08:42:54.292Z"
+      }
+    ],
+    "isHeadOffice": false
+  }
+]
